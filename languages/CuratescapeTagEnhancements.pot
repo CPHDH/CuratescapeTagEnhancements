@@ -1,0 +1,210 @@
+# CuratescapeTagEnhancements translation template.
+# Copyright (C) 2026
+msgid ""
+msgstr ""
+"Project-Id-Version: CuratescapeTagEnhancements\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Add Enhanced Tag"
+msgstr ""
+
+msgid "Add Tag Enhancement"
+msgstr ""
+
+msgid "Add text to provide context or other information related to the configured tag."
+msgstr ""
+
+msgid "An Enhanced Tag already exists for this tag selection."
+msgstr ""
+
+msgid "CSS selector for the element that displays the Enhanced Tag content block. A comma-separated list will use the first match. The default list works for most themes: <code>[role=\"main\"], main, #content</code>. Leave blank to use the location set by your theme. See <a href=\"https://omeka.org/classic/plugins/CuratescapeTagEnhancements/\">plugin documentation</a> for additional information."
+msgstr ""
+
+msgid "Checking this box will make this enhancement public"
+msgstr ""
+
+msgid "Choose an item to appear first in the items list. Begin typing the title or ID of an item to highlight for this tag selection. Limited to items matching the tag selection entered above. Type a single space to list available items. Clear the field to remove the selection."
+msgstr ""
+
+msgid "Content Insert Selector"
+msgstr ""
+
+msgid "Delete"
+msgstr ""
+
+msgid "Display Curatescape tour that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a> plugin."
+msgstr ""
+
+msgid "Display Exhibit Builder exhibit that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a> plugin."
+msgstr ""
+
+msgid "Display Settings"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "Edit Enhanced Tag"
+msgstr ""
+
+msgid "Enhanced Tag"
+msgstr ""
+
+msgid "Enhanced Tag content will only be visible on landing pages."
+msgstr ""
+
+msgid "Enhanced Tags"
+msgstr ""
+
+msgid "Enter a heading to display above the main text. Defaults to the tag name if left blank."
+msgstr ""
+
+msgid "Enter the tag name(s). Tags separated by %s will match records having all listed tags (i.e. both rather than either)."
+msgstr ""
+
+msgid "Featured %s"
+msgstr ""
+
+msgid "Featured Item"
+msgstr ""
+
+msgid "Featured Items"
+msgstr ""
+
+msgid "Featured item not found."
+msgstr ""
+
+msgid "Hide secondary navigation and other page elements on landing pages. Theme support varies."
+msgstr ""
+
+msgid "Invalid security token."
+msgstr ""
+
+msgid "Item #%d (not found)"
+msgstr ""
+
+msgid "Landing Page"
+msgstr ""
+
+msgid "Landing Pages Only"
+msgstr ""
+
+msgid "Landing page slug may only contain lowercase letters, numbers, underscores, and dashes."
+msgstr ""
+
+msgid "Link to Landing Pages"
+msgstr ""
+
+msgid "List of related tags separated by %s to display on the theme page."
+msgstr ""
+
+msgid "No items currently match this tag selection. If a tag was deleted or merged, update the selection."
+msgstr ""
+
+msgid "No matching items"
+msgstr ""
+
+msgid "Optional. Enter a slug to create a landing page at <code>/tag/&lt;slug&gt;</code>. Lowercase letters, numbers, underscores, and dashes only."
+msgstr ""
+
+msgid "Point tag links to landing pages when available. Theme support varies."
+msgstr ""
+
+msgid "Private"
+msgstr ""
+
+msgid "Published"
+msgstr ""
+
+msgid "Related %s"
+msgstr ""
+
+msgid "Related Content"
+msgstr ""
+
+msgid "Related Exhibit"
+msgstr ""
+
+msgid "Related Tag"
+msgid_plural "Related Tags"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Related Tags"
+msgstr ""
+
+msgid "Related Tour"
+msgstr ""
+
+msgid "Related tags cannot include the tag being enhanced: %s"
+msgstr ""
+
+msgid "Save Changes"
+msgstr ""
+
+msgid "Search by title or item ID"
+msgstr ""
+
+msgid "Simplify Navigation"
+msgstr ""
+
+msgid "Tag"
+msgstr ""
+
+msgid "Tag and landing pages display featured items first by default."
+msgstr ""
+
+msgid "Tag enhancement deleted."
+msgstr ""
+
+msgid "Tag enhancement saved."
+msgstr ""
+
+msgid "Tag is required."
+msgstr ""
+
+msgid "Text"
+msgstr ""
+
+msgid "The Curatescape Tag Enhancements plugin is currently configured to show Enhanced Tag content only on landing pages. The saved record will not appear on the public site until it has a landing page slug."
+msgstr ""
+
+msgid "The featured item must have the tag(s) being enhanced."
+msgstr ""
+
+msgid "The query returned no results."
+msgstr ""
+
+msgid "The query selector contains characters that are not valid."
+msgstr ""
+
+msgid "This landing page slug is already in use."
+msgstr ""
+
+msgid "This will delete the enhancement for \"%s\". The tag itself and its items are not affected."
+msgstr ""
+
+msgid "Title"
+msgstr ""
+
+msgid "To learn about Curatescape mobile apps for iOS and Android, visit %1s. For support, create an account at %2s."
+msgstr ""
+
+msgid "Uninstalling permanently deletes all Enhanced Tags, including their landing pages, and the plugin settings."
+msgstr ""
+
+msgid "Use the following options to control how content appears on tag and landing pages."
+msgstr ""
+
+msgid "Use the following options to display other records that share the tag on tag and landing pages."
+msgstr ""
+
+msgid "You have no enhanced tags."
+msgstr ""

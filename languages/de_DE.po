@@ -1,0 +1,218 @@
+# German Translation for Curatescape Tag Enhancements plugin for Omeka Classic
+# Copyright (C) 2026 Center for Public History + Digital Humanities at Cleveland State University
+# This file is distributed under the same license as the plugin package.
+# Center for Public History + Digital Humanities at Cleveland State University <digitalhumanities@csuohio.edu>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: CuratescapeTagEnhancements\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Center for Public History + Digital Humanities at Cleveland State University <digitalhumanities@csuohio.edu>\n"
+"Language-Team: Center for Public History + Digital Humanities at Cleveland State University <digitalhumanities@csuohio.edu>\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Add Enhanced Tag"
+msgstr "Erweitertes Tag hinzufügen"
+
+msgid "Add Tag Enhancement"
+msgstr "Tag-Erweiterung hinzufügen"
+
+msgid "Add text to provide context or other information related to the configured tag."
+msgstr "Fügen Sie Text hinzu, um Kontext oder weitere Informationen zum konfigurierten Tag bereitzustellen."
+
+msgid "An Enhanced Tag already exists for this tag selection."
+msgstr "Für diese Tag-Auswahl gibt es bereits ein erweitertes Tag."
+
+msgid "CSS selector for the element that displays the Enhanced Tag content block. A comma-separated list will use the first match. The default list works for most themes: <code>[role=\"main\"], main, #content</code>. Leave blank to use the location set by your theme. See <a href=\"https://omeka.org/classic/plugins/CuratescapeTagEnhancements/\">plugin documentation</a> for additional information."
+msgstr "CSS-Selektor für das Element, das den Inhaltsblock des erweiterten Tags anzeigt. Bei einer kommagetrennten Liste wird der erste Treffer verwendet. Die Standardliste funktioniert für die meisten Themes: <code>[role=\"main\"], main, #content</code>. Leer lassen, um die vom Theme festgelegte Position zu verwenden. Weitere Informationen finden Sie in der <a href=\"https://omeka.org/classic/plugins/CuratescapeTagEnhancements/\">Plugin-Dokumentation</a>."
+
+msgid "Checking this box will make this enhancement public"
+msgstr "Wenn Sie dieses Kästchen aktivieren, wird diese Erweiterung öffentlich"
+
+msgid "Choose an item to appear first in the items list. Begin typing the title or ID of an item to highlight for this tag selection. Limited to items matching the tag selection entered above. Type a single space to list available items. Clear the field to remove the selection."
+msgstr "Wählen Sie ein Objekt, das in der Objektliste zuerst erscheinen soll. Beginnen Sie mit der Eingabe des Titels oder der ID eines Objekts, das für diese Tag-Auswahl hervorgehoben werden soll. Beschränkt auf Objekte, die der oben eingegebenen Tag-Auswahl entsprechen. Geben Sie ein einzelnes Leerzeichen ein, um die verfügbaren Objekte aufzulisten. Leeren Sie das Feld, um die Auswahl zu entfernen."
+
+msgid "Content Insert Selector"
+msgstr "Selektor für die Inhaltseinfügung"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Display Curatescape tour that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a> plugin."
+msgstr "Eine Curatescape-Tour mit demselben Tag anzeigen. Erfordert das Plugin <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a>."
+
+msgid "Display Exhibit Builder exhibit that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a> plugin."
+msgstr "Eine Exhibit-Builder-Ausstellung mit demselben Tag anzeigen. Erfordert das Plugin <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a>."
+
+msgid "Display Settings"
+msgstr "Anzeige-Einstellungen"
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Edit Enhanced Tag"
+msgstr "Erweitertes Tag bearbeiten"
+
+msgid "Enhanced Tag"
+msgstr "Erweitertes Tag"
+
+msgid "Enhanced Tag content will only be visible on landing pages."
+msgstr "Inhalte erweiterter Tags sind nur auf Landingpages sichtbar."
+
+msgid "Enhanced Tags"
+msgstr "Erweiterte Tags"
+
+msgid "Enter a heading to display above the main text. Defaults to the tag name if left blank."
+msgstr "Geben Sie eine Überschrift ein, die über dem Haupttext angezeigt wird. Bleibt das Feld leer, wird der Tag-Name verwendet."
+
+msgid "Enter the tag name(s). Tags separated by %s will match records having all listed tags (i.e. both rather than either)."
+msgstr "Geben Sie den oder die Tag-Namen ein. Durch %s getrennte Tags treffen auf Datensätze zu, die alle aufgeführten Tags haben (also beide statt eines von beiden)."
+
+msgid "Featured %s"
+msgstr "%s im Fokus"
+
+msgid "Featured Item"
+msgstr "Objekt im Fokus"
+
+msgid "Featured Items"
+msgstr "Hervorgehobene Objekte"
+
+msgid "Featured item not found."
+msgstr "Das Objekt im Fokus wurde nicht gefunden."
+
+msgid "Hide secondary navigation and other page elements on landing pages. Theme support varies."
+msgstr "Sekundäre Navigation und andere Seitenelemente auf Landingpages ausblenden. Die Theme-Unterstützung variiert."
+
+msgid "Invalid security token."
+msgstr "Ungültiges Sicherheitstoken."
+
+msgid "Item #%d (not found)"
+msgstr "Objekt #%d (nicht gefunden)"
+
+msgid "Landing Page"
+msgstr "Landingpage"
+
+msgid "Landing Pages Only"
+msgstr "Nur Landingpages"
+
+msgid "Landing page slug may only contain lowercase letters, numbers, underscores, and dashes."
+msgstr "Der Slug der Landingpage darf nur Kleinbuchstaben, Ziffern, Unterstriche und Bindestriche enthalten."
+
+msgid "Link to Landing Pages"
+msgstr "Auf Landingpages verlinken"
+
+msgid "List of related tags separated by %s to display on the theme page."
+msgstr "Liste verwandter Tags, getrennt durch %s, die auf der öffentlichen Seite angezeigt werden."
+
+msgid "No items currently match this tag selection. If a tag was deleted or merged, update the selection."
+msgstr "Derzeit passt kein Objekt zu dieser Tag-Auswahl. Wurde ein Tag gelöscht oder zusammengeführt, aktualisieren Sie die Auswahl."
+
+msgid "No matching items"
+msgstr "Keine passenden Objekte"
+
+msgid "Optional. Enter a slug to create a landing page at <code>/tag/&lt;slug&gt;</code>. Lowercase letters, numbers, underscores, and dashes only."
+msgstr "Optional. Geben Sie einen Slug ein, um eine Landingpage unter <code>/tag/&lt;slug&gt;</code> zu erstellen. Nur Kleinbuchstaben, Ziffern, Unterstriche und Bindestriche."
+
+msgid "Point tag links to landing pages when available. Theme support varies."
+msgstr "Tag-Links nach Möglichkeit auf Landingpages verweisen lassen. Die Theme-Unterstützung variiert."
+
+msgid "Private"
+msgstr "Privat"
+
+msgid "Published"
+msgstr "Veröffentlicht"
+
+msgid "Related %s"
+msgstr "Verwandte %s"
+
+msgid "Related Content"
+msgstr "Verwandte Inhalte"
+
+msgid "Related Exhibit"
+msgstr "Verwandte Ausstellung"
+
+msgid "Related Tag"
+msgid_plural "Related Tags"
+msgstr[0] "Verwandtes Tag"
+msgstr[1] "Verwandte Tags"
+
+msgid "Related Tags"
+msgstr "Verwandte Tags"
+
+msgid "Related Tour"
+msgstr "Verwandte Tour"
+
+msgid "Related tags cannot include the tag being enhanced: %s"
+msgstr "Verwandte Tags dürfen das erweiterte Tag nicht enthalten: %s"
+
+msgid "Save Changes"
+msgstr "Änderungen speichern"
+
+msgid "Search by title or item ID"
+msgstr "Nach Titel oder Objekt-ID suchen"
+
+msgid "Simplify Navigation"
+msgstr "Navigation vereinfachen"
+
+msgid "Tag"
+msgstr "Tag"
+
+msgid "Tag and landing pages display featured items first by default."
+msgstr "Tag- und Landingpages zeigen hervorgehobene Objekte standardmäßig zuerst an."
+
+msgid "Tag enhancement deleted."
+msgstr "Tag-Erweiterung gelöscht."
+
+msgid "Tag enhancement saved."
+msgstr "Tag-Erweiterung gespeichert."
+
+msgid "Tag is required."
+msgstr "Ein Tag ist erforderlich."
+
+msgid "Text"
+msgstr "Text"
+
+msgid "The Curatescape Tag Enhancements plugin is currently configured to show Enhanced Tag content only on landing pages. The saved record will not appear on the public site until it has a landing page slug."
+msgstr "Das Plugin Curatescape Tag Enhancements ist derzeit so konfiguriert, dass Inhalte erweiterter Tags nur auf Landingpages angezeigt werden. Der gespeicherte Datensatz erscheint erst auf der öffentlichen Website, wenn er einen Landingpage-Slug hat."
+
+msgid "The featured item must have the tag(s) being enhanced."
+msgstr "Das Objekt im Fokus muss das bzw. die erweiterten Tags haben."
+
+msgid "The query returned no results."
+msgstr "Die Abfrage ergab keine Ergebnisse."
+
+msgid "The query selector contains characters that are not valid."
+msgstr "Der Selektor enthält ungültige Zeichen."
+
+msgid "This landing page slug is already in use."
+msgstr "Dieser Slug der Landingpage wird bereits verwendet."
+
+msgid "This will delete the enhancement for \"%s\". The tag itself and its items are not affected."
+msgstr "Dadurch wird die Erweiterung für \"%s\" gelöscht. Das Tag selbst und seine Objekte sind nicht betroffen."
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "To learn about Curatescape mobile apps for iOS and Android, visit %1s. For support, create an account at %2s."
+msgstr "Um mehr über Curatescape Mobile-Apps für iOS und Android zu erfahren, besuchen Sie %1s. Für Support erstellen Sie bitte ein Konto bei %2s."
+
+msgid "Uninstalling permanently deletes all Enhanced Tags, including their landing pages, and the plugin settings."
+msgstr "Bei der Deinstallation werden alle erweiterten Tags einschließlich ihrer Landingpages sowie die Plugin-Einstellungen dauerhaft gelöscht."
+
+msgid "Use the following options to control how content appears on tag and landing pages."
+msgstr "Verwenden Sie die folgenden Optionen, um festzulegen, wie Inhalte auf Tag- und Landingpages angezeigt werden."
+
+msgid "Use the following options to display other records that share the tag on tag and landing pages."
+msgstr "Verwenden Sie die folgenden Optionen, um auf Tag- und Landingpages weitere Datensätze mit demselben Tag anzuzeigen."
+
+msgid "You have no enhanced tags."
+msgstr "Sie haben keine erweiterten Tags."
+
+
+

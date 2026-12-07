@@ -1,0 +1,14 @@
+/* Core has no warning status; colors match core's yellow notices. */
+#content #flash li.warning {
+  color: #856404;
+  background-color: #fff3cd;
+  border-color: #ffeeba;
+}
+
+.cte-no-items.label {
+  color: #856404;
+  background: #fff3cd;
+}
+.cte-no-items.label:before {
+  content: "\f071"/"";
+}

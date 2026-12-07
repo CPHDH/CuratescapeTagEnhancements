@@ -1,0 +1,218 @@
+# French Translation for Curatescape Tag Enhancements plugin for Omeka Classic
+# Copyright (C) 2026 Center for Public History + Digital Humanities at Cleveland State University
+# This file is distributed under the same license as the plugin package.
+# Center for Public History + Digital Humanities at Cleveland State University <digitalhumanities@csuohio.edu>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: CuratescapeTagEnhancements\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-15\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Center for Public History + Digital Humanities at Cleveland State University <digitalhumanities@csuohio.edu>\n"
+"Language-Team: Center for Public History + Digital Humanities at Cleveland State University <digitalhumanities@csuohio.edu>\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Add Enhanced Tag"
+msgstr "Ajouter une étiquette enrichie"
+
+msgid "Add Tag Enhancement"
+msgstr "Ajouter un enrichissement d'étiquette"
+
+msgid "Add text to provide context or other information related to the configured tag."
+msgstr "Ajoutez du texte pour fournir du contexte ou d'autres informations liées à l'étiquette configurée."
+
+msgid "An Enhanced Tag already exists for this tag selection."
+msgstr "Une étiquette enrichie existe déjà pour cette sélection d'étiquettes."
+
+msgid "CSS selector for the element that displays the Enhanced Tag content block. A comma-separated list will use the first match. The default list works for most themes: <code>[role=\"main\"], main, #content</code>. Leave blank to use the location set by your theme. See <a href=\"https://omeka.org/classic/plugins/CuratescapeTagEnhancements/\">plugin documentation</a> for additional information."
+msgstr "Sélecteur CSS de l'élément qui affiche le bloc de contenu de l'étiquette enrichie. Une liste séparée par des virgules utilisera la première correspondance. La liste par défaut convient à la plupart des thèmes : <code>[role=\"main\"], main, #content</code>. Laissez vide pour utiliser l'emplacement défini par votre thème. Consultez la <a href=\"https://omeka.org/classic/plugins/CuratescapeTagEnhancements/\">documentation du plugin</a> pour plus d'informations."
+
+msgid "Checking this box will make this enhancement public"
+msgstr "Cocher cette case rendra cet enrichissement public"
+
+msgid "Choose an item to appear first in the items list. Begin typing the title or ID of an item to highlight for this tag selection. Limited to items matching the tag selection entered above. Type a single space to list available items. Clear the field to remove the selection."
+msgstr "Choisissez un élément à afficher en premier dans la liste des éléments. Commencez à saisir le titre ou l'ID d'un élément à mettre en avant pour cette sélection d'étiquettes. Limité aux éléments correspondant à la sélection d'étiquettes saisie ci-dessus. Tapez un seul espace pour afficher les éléments disponibles. Videz le champ pour supprimer la sélection."
+
+msgid "Content Insert Selector"
+msgstr "Sélecteur d'insertion du contenu"
+
+msgid "Delete"
+msgstr "Supprimer"
+
+msgid "Display Curatescape tour that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a> plugin."
+msgstr "Afficher une visite Curatescape portant la même étiquette. Nécessite le plugin <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a>."
+
+msgid "Display Exhibit Builder exhibit that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a> plugin."
+msgstr "Afficher une exposition Exhibit Builder portant la même étiquette. Nécessite le plugin <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a>."
+
+msgid "Display Settings"
+msgstr "Paramètres d'affichage"
+
+msgid "Edit"
+msgstr "Modifier"
+
+msgid "Edit Enhanced Tag"
+msgstr "Modifier l'étiquette enrichie"
+
+msgid "Enhanced Tag"
+msgstr "Étiquette enrichie"
+
+msgid "Enhanced Tag content will only be visible on landing pages."
+msgstr "Le contenu des étiquettes enrichies ne sera visible que sur les pages de destination."
+
+msgid "Enhanced Tags"
+msgstr "Étiquettes enrichies"
+
+msgid "Enter a heading to display above the main text. Defaults to the tag name if left blank."
+msgstr "Saisissez un titre à afficher au-dessus du texte principal. Si le champ est vide, le nom de l'étiquette est utilisé."
+
+msgid "Enter the tag name(s). Tags separated by %s will match records having all listed tags (i.e. both rather than either)."
+msgstr "Saisissez le ou les noms d'étiquettes. Les étiquettes séparées par %s correspondront aux enregistrements portant toutes les étiquettes indiquées (c.-à-d. les deux plutôt que l'une ou l'autre)."
+
+msgid "Featured %s"
+msgstr "%s en vedette"
+
+msgid "Featured Item"
+msgstr "Élément en vedette"
+
+msgid "Featured Items"
+msgstr "Éléments à la une"
+
+msgid "Featured item not found."
+msgstr "Élément en vedette introuvable."
+
+msgid "Hide secondary navigation and other page elements on landing pages. Theme support varies."
+msgstr "Masquer la navigation secondaire et d'autres éléments de page sur les pages de destination. La prise en charge varie selon le thème."
+
+msgid "Invalid security token."
+msgstr "Jeton de sécurité non valide."
+
+msgid "Item #%d (not found)"
+msgstr "Élément #%d (introuvable)"
+
+msgid "Landing Page"
+msgstr "Page de destination"
+
+msgid "Landing Pages Only"
+msgstr "Pages de destination uniquement"
+
+msgid "Landing page slug may only contain lowercase letters, numbers, underscores, and dashes."
+msgstr "Le slug de la page de destination ne peut contenir que des lettres minuscules, des chiffres, des tirets bas et des tirets."
+
+msgid "Link to Landing Pages"
+msgstr "Lier aux pages de destination"
+
+msgid "List of related tags separated by %s to display on the theme page."
+msgstr "Liste d'étiquettes connexes, séparées par %s, à afficher sur la page publique."
+
+msgid "No items currently match this tag selection. If a tag was deleted or merged, update the selection."
+msgstr "Aucun élément ne correspond actuellement à cette sélection d'étiquettes. Si une étiquette a été supprimée ou fusionnée, mettez à jour la sélection."
+
+msgid "No matching items"
+msgstr "Aucun élément correspondant"
+
+msgid "Optional. Enter a slug to create a landing page at <code>/tag/&lt;slug&gt;</code>. Lowercase letters, numbers, underscores, and dashes only."
+msgstr "Facultatif. Saisissez un slug pour créer une page de destination à l'adresse <code>/tag/&lt;slug&gt;</code>. Lettres minuscules, chiffres, tirets bas et tirets uniquement."
+
+msgid "Point tag links to landing pages when available. Theme support varies."
+msgstr "Faire pointer les liens d'étiquettes vers les pages de destination lorsqu'elles existent. La prise en charge varie selon le thème."
+
+msgid "Private"
+msgstr "Privé"
+
+msgid "Published"
+msgstr "Publié"
+
+msgid "Related %s"
+msgstr "%s connexes"
+
+msgid "Related Content"
+msgstr "Contenu connexe"
+
+msgid "Related Exhibit"
+msgstr "Exposition connexe"
+
+msgid "Related Tag"
+msgid_plural "Related Tags"
+msgstr[0] "Étiquette connexe"
+msgstr[1] "Étiquettes connexes"
+
+msgid "Related Tags"
+msgstr "Étiquettes connexes"
+
+msgid "Related Tour"
+msgstr "Visite connexe"
+
+msgid "Related tags cannot include the tag being enhanced: %s"
+msgstr "Les étiquettes connexes ne peuvent pas inclure l'étiquette enrichie : %s"
+
+msgid "Save Changes"
+msgstr "Enregistrer les modifications"
+
+msgid "Search by title or item ID"
+msgstr "Rechercher par titre ou ID d'élément"
+
+msgid "Simplify Navigation"
+msgstr "Simplifier la navigation"
+
+msgid "Tag"
+msgstr "Étiquette"
+
+msgid "Tag and landing pages display featured items first by default."
+msgstr "Les pages d'étiquettes et de destination affichent par défaut les éléments à la une en premier."
+
+msgid "Tag enhancement deleted."
+msgstr "Enrichissement d'étiquette supprimé."
+
+msgid "Tag enhancement saved."
+msgstr "Enrichissement d'étiquette enregistré."
+
+msgid "Tag is required."
+msgstr "L'étiquette est obligatoire."
+
+msgid "Text"
+msgstr "Texte"
+
+msgid "The Curatescape Tag Enhancements plugin is currently configured to show Enhanced Tag content only on landing pages. The saved record will not appear on the public site until it has a landing page slug."
+msgstr "Le plugin Curatescape Tag Enhancements est actuellement configuré pour n'afficher le contenu des étiquettes enrichies que sur les pages de destination. L'enregistrement sauvegardé n'apparaîtra pas sur le site public tant qu'il n'aura pas de slug de page de destination."
+
+msgid "The featured item must have the tag(s) being enhanced."
+msgstr "L'élément en vedette doit porter la ou les étiquettes enrichies."
+
+msgid "The query returned no results."
+msgstr "La requête n'a renvoyé aucun résultat."
+
+msgid "The query selector contains characters that are not valid."
+msgstr "Le sélecteur contient des caractères non valides."
+
+msgid "This landing page slug is already in use."
+msgstr "Ce slug de page de destination est déjà utilisé."
+
+msgid "This will delete the enhancement for \"%s\". The tag itself and its items are not affected."
+msgstr "Cela supprimera l'enrichissement de \"%s\". L'étiquette elle-même et ses éléments ne sont pas affectés."
+
+msgid "Title"
+msgstr "Titre"
+
+msgid "To learn about Curatescape mobile apps for iOS and Android, visit %1s. For support, create an account at %2s."
+msgstr "Pour en savoir plus sur les applications mobiles Curatescape pour iOS et Android, visitez %1s. Pour obtenir de l'aide, créez un compte sur %2s."
+
+msgid "Uninstalling permanently deletes all Enhanced Tags, including their landing pages, and the plugin settings."
+msgstr "La désinstallation supprime définitivement toutes les étiquettes enrichies, y compris leurs pages de destination, ainsi que les paramètres du plugin."
+
+msgid "Use the following options to control how content appears on tag and landing pages."
+msgstr "Utilisez les options suivantes pour contrôler l'affichage du contenu sur les pages d'étiquettes et de destination."
+
+msgid "Use the following options to display other records that share the tag on tag and landing pages."
+msgstr "Utilisez les options suivantes pour afficher, sur les pages d'étiquettes et de destination, d'autres enregistrements portant la même étiquette."
+
+msgid "You have no enhanced tags."
+msgstr "Vous n'avez aucune étiquette enrichie."
+
+
+
