@@ -49,14 +49,14 @@ class CuratescapeTagEnhancements_View_Helper_CteHookConfigForm extends Zend_View
             <!-- Show Exhibits -->
             <?php $this->configFormCheckBox(
                 'cte_show_exhibits',
-                __('Related Exhibit'),
-                __('Display Exhibit Builder exhibit that shares the tag. Requires <a href="https://omeka.org/classic/plugins/ExhibitBuilder">Exhibit Builder</a> plugin.')
+                __('Related Exhibits'),
+                __('Display Exhibit Builder exhibits that share the tag. Requires <a href="https://omeka.org/classic/plugins/ExhibitBuilder">Exhibit Builder</a> plugin.')
             ); ?>
             <!-- Show Tours -->
             <?php $this->configFormCheckBox(
                 'cte_show_tours',
-                __('Related Tour'),
-                __('Display Curatescape tour that shares the tag. Requires <a href="https://omeka.org/classic/plugins/Curatescape">Curatescape Stories & Tours</a> plugin.')
+                __('Related Tours'),
+                __('Display Curatescape tours that share the tag. Requires <a href="https://omeka.org/classic/plugins/Curatescape">Curatescape Stories & Tours</a> plugin.')
             ); ?>
         </fieldset>
         <?php

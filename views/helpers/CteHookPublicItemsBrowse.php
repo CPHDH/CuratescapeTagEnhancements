@@ -18,8 +18,8 @@ class CuratescapeTagEnhancements_View_Helper_CteHookPublicItemsBrowse extends Ze
                 'content' => $this->get_content($cte_record['content']),
                 'related_tags' => $this->get_related_tags($cte_record['related_tags']),
                 'featured_item' => $this->get_featured_item(intval($cte_record['featured_item_id'])),
-                'related_exhibit' => $this->get_related_exhibit($cte_record['tag_name']),
-                'related_tour' => $this->get_related_tour($cte_record['tag_name']),
+                'related_exhibits' => $this->get_related_exhibits($cte_record['tag_name']),
+                'related_tours' => $this->get_related_tours($cte_record['tag_name']),
             )
         );
         $this->view->setScriptPath(array_reverse($paths));
@@ -147,39 +147,65 @@ class CuratescapeTagEnhancements_View_Helper_CteHookPublicItemsBrowse extends Ze
         return $arr;
     }
 
-    private function get_related_exhibit($tag_name = null)
+    private function get_related_exhibits($tag_name = null)
     {
         if(
             !get_option('cte_show_exhibits') || 
             !plugin_is_active('ExhibitBuilder') || 
             !$tag_name
         ) return;
-        $cte_exhibit = get_record('Exhibit',array('tags'=>$tag_name));
-        if(!$cte_exhibit) return;
-        $arr = array(
-            'record' => $cte_exhibit, // add'l data here for theme devs if they want it
-            'record_url' => record_url($cte_exhibit),
-            'display_title' => metadata($cte_exhibit,'Title'),
-            'label' => html_escape(__('Related Exhibit')),
+        $records = $this->get_related_records('Exhibit', $tag_name);
+        if(!$records) return;
+        $rows = array_map(function($exhibit){
+            $title = metadata($exhibit, 'Title');
+            return array(
+                'record' => $exhibit,
+                'record_url' => record_url($exhibit),
+                'display_title' => $title,
+                'link' => link_to($exhibit, null, $title),
+            );
+        }, $records);
+        return array(
+            'records' => $rows, // add'l data here for theme devs if they want it
+            'display' => implode(', ', array_column($rows, 'link')),
+            'label' => html_escape(__(plural('Related Exhibit', 'Related Exhibits', count($records)))),
         );
-        return $arr;
     }
 
-    private function get_related_tour($tag_name = null)
+    private function get_related_tours($tag_name = null)
     {
         if(
             !get_option('cte_show_tours') || 
             !plugin_is_active('Curatescape', '1.1') || 
             !$tag_name
         ) return;
-        $cte_tour = get_record('CuratescapeTour', array('tags'=>$tag_name));
-        if(!$cte_tour) return;
-        $arr = array(
-            'record' => $cte_tour, // add'l data here for theme devs if they want it
-            'record_url' => record_url($cte_tour),
-            'display_title' => metadata($cte_tour,'Title'),
-            'label' => html_escape(($alt = get_option('curatescape_alt_tour_name')) ? __('Related %s', $alt) : __('Related Tour')),
+        $records = $this->get_related_records('CuratescapeTour', $tag_name);
+        if(!$records) return;
+        $alt = get_option(count($records) === 1 ? 'curatescape_alt_tour_name' : 'curatescape_alt_tour_name_p');
+        $rows = array_map(function($tour){
+            $title = metadata($tour, 'Title');
+            return array(
+                'record' => $tour,
+                'record_url' => record_url($tour),
+                'display_title' => $title,
+                'link' => link_to($tour, null, $title),
+            );
+        }, $records);
+        return array(
+            'records' => $rows, // add'l data here for theme devs if they want it
+            'display' => implode(', ', array_column($rows, 'link')),
+            'label' => html_escape($alt ? __('Related %s', $alt) : __(plural('Related Tour', 'Related Tours', count($records)))),
         );
-        return $arr;
+    }
+
+    private function get_related_records($model, $tag_name)
+    {
+        $table = get_db()->getTable($model);
+        $alias = $table->getTableAlias();
+        $select = $table->getSelectForFindBy(array('tags' => $tag_name))
+            ->reset(Zend_Db_Select::ORDER)
+            ->order("$alias.featured DESC")
+            ->order("$alias.modified DESC");
+        return $table->fetchObjects($select);
     }
 }

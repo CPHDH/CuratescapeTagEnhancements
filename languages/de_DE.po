@@ -44,11 +44,11 @@ msgstr "Selektor für die Inhaltseinfügung"
 msgid "Delete"
 msgstr "Löschen"
 
-msgid "Display Curatescape tour that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a> plugin."
-msgstr "Eine Curatescape-Tour mit demselben Tag anzeigen. Erfordert das Plugin <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a>."
+msgid "Display Curatescape tours that share the tag. Requires <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a> plugin."
+msgstr "Curatescape-Touren mit demselben Tag anzeigen. Erfordert das Plugin <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a>."
 
-msgid "Display Exhibit Builder exhibit that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a> plugin."
-msgstr "Eine Exhibit-Builder-Ausstellung mit demselben Tag anzeigen. Erfordert das Plugin <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a>."
+msgid "Display Exhibit Builder exhibits that share the tag. Requires <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a> plugin."
+msgstr "Exhibit-Builder-Ausstellungen mit demselben Tag anzeigen. Erfordert das Plugin <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a>."
 
 msgid "Display Settings"
 msgstr "Anzeige-Einstellungen"
@@ -135,7 +135,12 @@ msgid "Related Content"
 msgstr "Verwandte Inhalte"
 
 msgid "Related Exhibit"
-msgstr "Verwandte Ausstellung"
+msgid_plural "Related Exhibits"
+msgstr[0] "Verwandte Ausstellung"
+msgstr[1] "Verwandte Ausstellungen"
+
+msgid "Related Exhibits"
+msgstr "Verwandte Ausstellungen"
 
 msgid "Related Tag"
 msgid_plural "Related Tags"
@@ -146,7 +151,12 @@ msgid "Related Tags"
 msgstr "Verwandte Tags"
 
 msgid "Related Tour"
-msgstr "Verwandte Tour"
+msgid_plural "Related Tours"
+msgstr[0] "Verwandte Tour"
+msgstr[1] "Verwandte Touren"
+
+msgid "Related Tours"
+msgstr "Verwandte Touren"
 
 msgid "Related tags cannot include the tag being enhanced: %s"
 msgstr "Verwandte Tags dürfen das erweiterte Tag nicht enthalten: %s"
@@ -213,6 +223,3 @@ msgstr "Verwenden Sie die folgenden Optionen, um auf Tag- und Landingpages weite
 
 msgid "You have no enhanced tags."
 msgstr "Sie haben keine erweiterten Tags."
-
-
-

@@ -39,10 +39,10 @@ msgstr ""
 msgid "Delete"
 msgstr ""
 
-msgid "Display Curatescape tour that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a> plugin."
+msgid "Display Curatescape tours that share the tag. Requires <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a> plugin."
 msgstr ""
 
-msgid "Display Exhibit Builder exhibit that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a> plugin."
+msgid "Display Exhibit Builder exhibits that share the tag. Requires <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a> plugin."
 msgstr ""
 
 msgid "Display Settings"
@@ -130,6 +130,11 @@ msgid "Related Content"
 msgstr ""
 
 msgid "Related Exhibit"
+msgid_plural "Related Exhibits"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Related Exhibits"
 msgstr ""
 
 msgid "Related Tag"
@@ -141,6 +146,11 @@ msgid "Related Tags"
 msgstr ""
 
 msgid "Related Tour"
+msgid_plural "Related Tours"
+msgstr[0] ""
+msgstr[1] ""
+
+msgid "Related Tours"
 msgstr ""
 
 msgid "Related tags cannot include the tag being enhanced: %s"

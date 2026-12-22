@@ -27,21 +27,19 @@
 			<?php echo $content; ?>
 		</div>
 		<?php endif; ?>
-		<?php if($related_tags || $related_exhibit || $related_tour): ?>
+		<?php if($related_tags || $related_exhibits || $related_tours): ?>
 			<ul>
 				<!-- exhibits -->
-				<?php if($related_exhibit): ?>
-				<li><span><?php echo $related_exhibit['label'];?>:</span>
-				<a href="<?php echo html_escape($related_exhibit['record_url']); ?>">
-					<?php echo $related_exhibit['display_title'];?>
-				</a></li>
+				<?php if($related_exhibits): ?>
+				<li><span><?php echo $related_exhibits['label'];?>:</span>
+					<?php echo $related_exhibits['display'];?>
+				</li>
 				<?php endif; ?>
 				<!-- tours -->
-				<?php if($related_tour): ?>
-				<li><span><?php echo $related_tour['label'];?>:</span>
-				<a href="<?php echo html_escape($related_tour['record_url']); ?>">
-					<?php echo $related_tour['display_title'];?>
-				</a></li>
+				<?php if($related_tours): ?>
+				<li><span><?php echo $related_tours['label'];?>:</span>
+					<?php echo $related_tours['display'];?>
+				</li>
 				<?php endif; ?>
 				<!-- tags -->
 				<?php if($related_tags): ?>

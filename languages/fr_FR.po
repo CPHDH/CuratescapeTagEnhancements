@@ -44,11 +44,11 @@ msgstr "Sélecteur d'insertion du contenu"
 msgid "Delete"
 msgstr "Supprimer"
 
-msgid "Display Curatescape tour that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a> plugin."
-msgstr "Afficher une visite Curatescape portant la même étiquette. Nécessite le plugin <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a>."
+msgid "Display Curatescape tours that share the tag. Requires <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a> plugin."
+msgstr "Afficher les visites Curatescape portant la même étiquette. Nécessite le plugin <a href=\"https://omeka.org/classic/plugins/Curatescape\">Curatescape Stories & Tours</a>."
 
-msgid "Display Exhibit Builder exhibit that shares the tag. Requires <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a> plugin."
-msgstr "Afficher une exposition Exhibit Builder portant la même étiquette. Nécessite le plugin <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a>."
+msgid "Display Exhibit Builder exhibits that share the tag. Requires <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a> plugin."
+msgstr "Afficher les expositions Exhibit Builder portant la même étiquette. Nécessite le plugin <a href=\"https://omeka.org/classic/plugins/ExhibitBuilder\">Exhibit Builder</a>."
 
 msgid "Display Settings"
 msgstr "Paramètres d'affichage"
@@ -135,7 +135,12 @@ msgid "Related Content"
 msgstr "Contenu connexe"
 
 msgid "Related Exhibit"
-msgstr "Exposition connexe"
+msgid_plural "Related Exhibits"
+msgstr[0] "Exposition connexe"
+msgstr[1] "Expositions connexes"
+
+msgid "Related Exhibits"
+msgstr "Expositions connexes"
 
 msgid "Related Tag"
 msgid_plural "Related Tags"
@@ -146,7 +151,12 @@ msgid "Related Tags"
 msgstr "Étiquettes connexes"
 
 msgid "Related Tour"
-msgstr "Visite connexe"
+msgid_plural "Related Tours"
+msgstr[0] "Visite connexe"
+msgstr[1] "Visites connexes"
+
+msgid "Related Tours"
+msgstr "Visites connexes"
 
 msgid "Related tags cannot include the tag being enhanced: %s"
 msgstr "Les étiquettes connexes ne peuvent pas inclure l'étiquette enrichie : %s"
@@ -213,6 +223,3 @@ msgstr "Utilisez les options suivantes pour afficher, sur les pages d'étiquette
 
 msgid "You have no enhanced tags."
 msgstr "Vous n'avez aucune étiquette enrichie."
-
-
-

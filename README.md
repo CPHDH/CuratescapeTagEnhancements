@@ -42,8 +42,8 @@ If you have other questions or issues relating to theme compatibility, please le
 
 ### Related Content Options
 
-- **Related Exhibit**: Links to an Exhibit Builder exhibit that has the same tag(s). Requires the Exhibit Builder plugin.
-- **Related Tour**: Links to a Curatescape tour that has the same tag(s). Requires the Curatescape Stories & Tours plugin, version 1.1 or later.
+- **Related Exhibits**: Links to Exhibit Builder exhibits that have the same tag(s), featured exhibits first, then the most recently modified. Requires the Exhibit Builder plugin.
+- **Related Tours**: Links to Curatescape tours that have the same tag(s), featured tours first, then the most recently modified. Requires the Curatescape Stories & Tours plugin, version 1.1 or later.
 
 ## Tag Enhancements
 
@@ -80,8 +80,8 @@ The template receives the following variables. Values are already escaped for HT
 - `$title`: The heading: the Title, or the tag name(s) if no Title was entered.
 - `$content`: The text as HTML paragraphs, or `null` if empty.
 - `$featured_item`: `record`, `record_url`, `display_title`, and `label`, or `null`. The default template does not display the featured item, since it is listed first in the results.
-- `$related_exhibit`: `record`, `record_url`, `display_title`, and `label`, or `null`.
-- `$related_tour`: `record`, `record_url`, `display_title`, and `label`, or `null`.
+- `$related_exhibits`: `records` (each with `record`, `record_url`, `display_title`, and `link`), `display` (the links separated by commas), and `label`, or `null`.
+- `$related_tours`: `records` (each with `record`, `record_url`, `display_title`, and `link`), `display` (the links separated by commas), and `label`, or `null`.
 - `$related_tags`: `records` (each with `tag_name`, `tag_count`, `tag_url`, and `tag_link`), `tag_display` (the links joined by the tag delimiter), and `label`, or `null`.
 
 ### Customizing the Output Location
